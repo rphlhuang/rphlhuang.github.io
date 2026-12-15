@@ -1,20 +1,49 @@
 [
     {
-        "title": "LiveLLNN: Reconfigurable, Heterogeneous Lookup Table-Based Logical Neural Networks",
-        "fileName": "LiveLLNN_ReconfigureableHeterogeneousLookupTableBasedLogicalNeuralNetworks.pdf",
-        "authors": "Raphael Huang, Marco Frank, Chad Baker",
-        "year": "2026"
+        "category": "Thesis",
+        "items": [
+            {
+                "title": "Be a Bit Clearer: A Sub-picosecond Comparison of FPGA Delay Sensors",
+                "fileName": "Thesis_RaphaelHuang_Final.pdf",
+                "authors": "Raphael Huang",
+                "year": "2026",
+                "venue": "M.S. Thesis, UC Santa Cruz"
+            }
+        ]
     },
     {
-        "title": "Optimizing Cell Resizing in OpenROAD flow scripts using OMT",
-        "fileName": "Optimizing_Cell_Resizing_in_OpenROAD_flow_scripts_using_OMT.pdf",
-        "authors": "Chad Baker, Raphael Huang, Wajid Ali, Anil Muddamsetti",
-        "year": "2025"
+        "category": "Posters (Peer-Reviewed)",
+        "items": [
+            {
+                "title": "Mallet: An Open-source Formal Verification Flow for Agile Domain-Specific Accelerator Development",
+                "fileName": "SC26_Poster__Mallet_REVISED.pdf",
+                "authors": "Raphael Huang, Kazutomo Yoshii",
+                "year": "2026",
+                "venue": "SC26"
+            }
+        ]
     },
     {
-        "title": "Modernizing LARS: Open-source, modular, and programmatically flexible scenario replay",
-        "fileName": "SULI_Final_Report.pdf",
-        "authors": "Raphael Huang, Nick Goberville",
-        "year": "2025"
+        "category": "Technical Reports",
+        "items": [
+            {
+                "title": "LiveLLNN: Reconfigurable, Heterogeneous Lookup Table-Based Logical Neural Networks",
+                "fileName": "LiveLLNN_ReconfigureableHeterogeneousLookupTableBasedLogicalNeuralNetworks.pdf",
+                "authors": "Raphael Huang, Marco Frank, Chad Baker",
+                "year": "2026"
+            },
+            {
+                "title": "Optimal Cell Resizing in OpenROAD-flow-scripts Using Optimization Modulo Theories",
+                "fileName": "Optimizing_Cell_Resizing_in_OpenROAD_flow_scripts_using_OMT.pdf",
+                "authors": "Chad Baker, Raphael Huang, Wajid Ali, Anil Muddamsetti",
+                "year": "2025"
+            },
+            {
+                "title": "Modernizing LARS: Open-source, Modular, and Programmatically Flexible Scenario Replay",
+                "fileName": "SULI_Final_Report.pdf",
+                "authors": "Raphael Huang, Nick Goberville",
+                "year": "2025"
+            }
+        ]
     }
 ]

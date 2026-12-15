@@ -60,18 +60,17 @@ function About() {
                     </div>
                     <div className="right-col">
                         <p className="main-body">
-                            I'm a hardware engineer, educator, and musician pursuing a Master's in
-                            Computer Science and Engineering at UC Santa Cruz. I'm expecting to graduate in December 2026.
+                            I'm a hardware engineer, educator, and musician who just finished a Master's in
+                            Computer Science and Engineering at UC Santa Cruz!
                             <br /><br />
-                            On the hardware side, I'm interested in formal verification and heterogenous computing.
-                            My work in education focuses redefining good education in the age of GenAI.
+                            On the hardware side, I'm looking for roles in formal verification, AI for EDA, and scientific computing.
+                            I'm also looking for opportunities to work in digital logic and FPGA education, such as lecturer or curriculum design roles. 
                             <br /><br />
-                            I'm currently a TA and the <a href="https://tlc.ucsc.edu/get-involved/join/graduate-pedagogy-fellows/">Graduate Pedagogy Fellow</a> for the Computer Science and Engineering department at UCSC.
-                            In the past, I've also worked as a recording engineer, TA, CAV/robotics engineer, and piano teacher.
+                            Recently, I was a Research Aide at Argonne National Lab, a TA at Baskin Engineering @ UCSC, and the <a href="https://tlc.ucsc.edu/get-involved/join/graduate-pedagogy-fellows/">Graduate Pedagogy Fellow</a> for the CSE department at UCSC.
+                            In the past, I've also worked as a recording engineer, curriculum designer, CAV/robotics engineer, and piano teacher.
                             <br /><br />
-                            I'm part of the <a href="https://hsc.ucsc.edu/">Hardware Systems Collective</a> at UCSC,
-                            where I research open-source alternatives to current
-                            proprietary workflows for digital design courses.
+                            As a part of the <a href="https://hsc.ucsc.edu/">Hardware Systems Collective</a> at UCSC,
+                            I researched optimizing FPGA delay sensors for side-channel security threats. My thesis is available <a href='https://rphlhuang.github.io/papers'>here</a>. 
                         </p>
                         <div className="footer">
                             <div className="email-wrapper" onClick={handleEmailClick} style={{ cursor: 'pointer', position: 'relative' }}>
